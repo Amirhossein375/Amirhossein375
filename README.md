@@ -37,8 +37,7 @@ Step-by-step data cleaning: missing values, duplicates, type fixes, categorical 
 ### 📈 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Amirhossein375&show_icons=true&theme=tokyonight" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Amirhossein375&layout=compact&theme=tokyonight" alt="Top languages" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Amirhossein375&theme=tokyonight" alt="GitHub streak" />
 </p>
 
 ---
